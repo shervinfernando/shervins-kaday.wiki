@@ -1,17 +1,16 @@
 ## Ingredients
 
-* 250g potatoes boiled, peeled and cut into cubes(1-inch roughly)
+* 500g potatoes boiled, peeled and cut into cubes(1-inch roughly)
 * 1 large onions sliced fine
 * 4 or 5 curry leaves
-* 2 cardamom pods slightly bruised
+* 24 cardamom pods slightly bruised
 * 1/2 teaspoon turmeric powder
-* 2 cardamom pods slightly bruised
-* 1/2 teaspoon cumin powder
-* 1/2 teaspoon red chilli flecks 
-* 1/2 teaspoon red chilli powder
+* 1 teaspoon cumin powder
+* 1 teaspoon red chilli flecks 
+* 1 teaspoon red chilli powder
 * 1 large green chilli slit lengthwise.
-* 1/2 teaspoon mustard seeds
-* 1 tablespoons Maldive fish
+* 1 teaspoon mustard seeds
+* 2 tablespoons Maldive fish
 * 6 tablespoons of oil
 
 HOW TO PARBOIL THE POTATOES.
