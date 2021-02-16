@@ -4,3 +4,5 @@
 
 * [Sri-Lankan Potato Fry (Ala Thel Dala)](https://github.com/shervinfernando/shervinazurelab/wiki/Devilled-Potatoes-%E2%80%93-Sri-Lankan-Potato-Fry-(Ala-Thel-Dala))
 
+* [Gotu Kola Sambol](https://github.com/shervinfernando/shervinazurelab/wiki/Gotu-Kola-Sambol)
+
