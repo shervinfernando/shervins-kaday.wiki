@@ -3,7 +3,7 @@
 * 1 large tomato, finely chopped
 * 1 small green finger chilli, finely sliced
 * 6 small red shallots, finely sliced (1/4 of a large Bombay Onion)
-* 2 tbsp of fresh grated coconut (alternatively use 200g/7oz fresh coconut flakes)
+* 6 tbsp of fresh grated coconut (alternatively use 200g fresh coconut flakes)
 * 1 tbsp Maldive fish flakes (dried tuna flakes, also known as Maldive chips)
 * ½ lime, juice only
 * 1/2 tsp of ground pepper
