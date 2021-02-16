@@ -29,4 +29,4 @@
 * Simmer until well flavoured (8-10 minutes), 
 * coconut milk and simmer until just cooked through (4-5 minutes). 
 
-![Fish Curry](https://github.com/shervinfernando/shervins-kaday/blob/master/recipes/images/web_fish_curry_srilankan.jpg)
+![Fish Curry](https://github.com/shervinfernando/shervins-kaday/blob/master/recipes/images/fish-curry.png)
