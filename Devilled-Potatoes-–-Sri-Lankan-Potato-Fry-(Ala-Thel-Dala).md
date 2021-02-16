@@ -21,8 +21,8 @@ HOW TO PARBOIL THE POTATOES.
 
 HOW TO COOK THE DEVIL POTATOES.
 * Have all the ingredients needed to make the spicy potato dish ready.
-* Place a cooking pan over medium heat and pour in the oil, add curry leaves(5 leaves), cardamom pods(2), Maldive fish, Onions and sauté.
-* Once the onion slices turn golden, add turmeric powder(1/2 tsp), cumin(1/2 tsp), add red chilli flecks(1/2 tsp), red chilli powder(1/2 tsp), green chillies(2) and finally, mustard seeds.
+* Place a cooking pan over medium heat and pour in the oil, add curry leaves, cardamom pods, Maldive fish, Onions and sauté.
+* Once the onion slices turn golden, add turmeric powder, cumin, add red chilli flecks, red chilli powder, green chillies and finally, mustard seeds.
 * reduce heat and continue cooking the ingredients in the pan while mixing to avoid any of the spices from burning for 2 minutes.
 * Add the cooked potatoes to the spices, season with salt and combine potatoes with the tempered ingredients. pour in a tablespoon of oil if you need the mixing to go smoothly.
 
