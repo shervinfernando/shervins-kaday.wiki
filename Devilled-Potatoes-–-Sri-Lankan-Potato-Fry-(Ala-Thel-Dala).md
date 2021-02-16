@@ -16,6 +16,8 @@
 
 HOW TO PARBOIL THE POTATOES.
 * Place the potatoes(with skin)in a pan, pour water just enough to cover the potatoes.
+
+![https://github.com/shervinfernando/shervinazurelab/blob/master/recipes/images/atd.jpg](ATD)
 * Boil the potatoes until they are tender. you can check if they are done by inserting a knife through the potatoes if the knife goes through smoothly, the potatoes are done.
 * Place the potatoes under running water and peel off the skin.
 * Since they are already boiled and soft, the potatoes will break into smaller cubes as you mix them with the spices, so cut them into larger cubes and set aside.
