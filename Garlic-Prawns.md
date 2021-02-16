@@ -16,7 +16,6 @@
 2 tbsp parsley, finely chopped (garnish)
 lemon wedges
 Bread for mopping!
-![Garlic Prawns](recipes/images/Garlic-Prawns_6.jpg)
 
 ## Instructions
 
@@ -29,3 +28,4 @@ COOKING
 * Add wine - it will sizzle and be steamy! Stir, scraping the bottom of the pan, until wine mostly evaporates - around 30 seconds.
 * Butter & lemon: Scatter remaining butter across pan, add lemon juice. After butter melts, stir for 30 seconds, then remove from stove.
 * Garnish & serve: Transfer to serving plate, sprinkle with parsley and serve with extra lemon wedges. Bread for mopping is essential - try this simple
+![Garlic Prawns](/recipes/images/Garlic-Prawns_6.jpg)
