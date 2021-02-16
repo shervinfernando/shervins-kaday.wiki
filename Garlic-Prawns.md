@@ -16,6 +16,7 @@
 2 tbsp parsley, finely chopped (garnish)
 lemon wedges
 Bread for mopping!
+![Garlic Prawns](recipes/images/Garlic-Prawns_6.jpg)
 
 ## Instructions
 
