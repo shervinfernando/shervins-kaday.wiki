@@ -29,4 +29,4 @@ COOKING
 * Butter & lemon: Scatter remaining butter across pan, add lemon juice. After butter melts, stir for 30 seconds, then remove from stove.
 * Garnish & serve: Transfer to serving plate, sprinkle with parsley and serve with extra lemon wedges. Bread for mopping is essential - try this simple.
 
-![Garlic Prawns](https://github.com/shervinfernando/shervinazurelab/blob/master/recipes/images/Garlic-Prawns_6.jpg)
+![Garlic Prawns](https://github.com/shervinfernando/shervins-kaday/blob/master/recipes/images/Garlic-Prawns_6.jpg)
