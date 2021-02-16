@@ -13,4 +13,4 @@
 * Finely chop the gotu kola, including the stalks, and place in a large bowl. Add the tomatoes, chilli, pepper and shallots and mix together.
 * Using a coconut scraper, scrape out the coconut flesh into a bowl. Add a couple of handfuls of coconut flesh to the bowl, along with the Maldive fish flakes, lime juice and a little salt. Mix well to combine, taste and add more salt if desired.
 
-![gotu_kola_sambol](https://github.com/shervinfernando/shervinazurelab/blob/master/recipes/images/gotu_kola_sambol.jpg)
+![gotu_kola_sambol](https://github.com/shervinfernando/shervins-kaday/blob/master/recipes/images/gotu_kola_sambol.jpg)
