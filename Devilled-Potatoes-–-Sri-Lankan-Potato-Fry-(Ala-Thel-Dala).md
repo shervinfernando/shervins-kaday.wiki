@@ -16,8 +16,6 @@
 
 HOW TO PARBOIL THE POTATOES.
 * Place the potatoes(with skin)in a pan, pour water just enough to cover the potatoes.
-
-![https://github.com/shervinfernando/shervinazurelab/blob/master/recipes/images/atd.jpg](ATD)
 * Boil the potatoes until they are tender. you can check if they are done by inserting a knife through the potatoes if the knife goes through smoothly, the potatoes are done.
 * Place the potatoes under running water and peel off the skin.
 * Since they are already boiled and soft, the potatoes will break into smaller cubes as you mix them with the spices, so cut them into larger cubes and set aside.
@@ -28,3 +26,5 @@ HOW TO COOK THE DEVIL POTATOES.
 * Once the onion slices turn golden, add turmeric powder(1/2 tsp), cumin(1/2 tsp), add red chilli flecks(1/2 tsp), red chilli powder(1/2 tsp), green chillies(2) and finally, mustard seeds.
 * reduce heat and continue cooking the ingredients in the pan while mixing to avoid any of the spices from burning for 2 minutes.
 * Add the cooked potatoes to the spices, season with salt and combine potatoes with the tempered ingredients. pour in a tablespoon of oil if you need the mixing to go smoothly.
+
+![https://github.com/shervinfernando/shervinazurelab/blob/master/recipes/images/atd.jpg](ATD)
