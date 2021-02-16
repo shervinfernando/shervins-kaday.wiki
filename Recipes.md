@@ -6,3 +6,5 @@
 
 * [Gotu Kola Sambol](https://github.com/shervinfernando/shervins-kaday/wiki/Gotu-Kola-Sambol)
 
+* [Fish Curry](https://github.com/shervinfernando/shervins-kaday/wiki/Fish-Curry)
+
