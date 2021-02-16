@@ -27,4 +27,4 @@ HOW TO COOK THE DEVIL POTATOES.
 * reduce heat and continue cooking the ingredients in the pan while mixing to avoid any of the spices from burning for 2 minutes.
 * Add the cooked potatoes to the spices, season with salt and combine potatoes with the tempered ingredients. pour in a tablespoon of oil if you need the mixing to go smoothly.
 
-![https://github.com/shervinfernando/shervinazurelab/blob/master/recipes/images/atd.jpg](ATD)
+![ATD](https://github.com/shervinfernando/shervinazurelab/blob/master/recipes/images/atd.jpg)
