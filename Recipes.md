@@ -8,3 +8,5 @@
 
 * [Fish Curry](https://github.com/shervinfernando/shervins-kaday/wiki/Fish-Curry)
 
+* [Kadala Thel dala- Stir-fired Chickpeas](https://github.com/shervinfernando/shervins-kaday/wiki/Kadala-Thel-dala-(Stir-fired-Chickpeas))
+
