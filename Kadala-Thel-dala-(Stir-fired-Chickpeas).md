@@ -27,3 +27,4 @@
 * Add the rest of the ingredients except the chickpeas and fry till the onions are gold brown.
 * Finally add the chickpeas, add salt taste. Fry for another 2-3 minutes. Serve hot.
 
+![kadala thel dala](https://github.com/shervinfernando/shervins-kaday/blob/master/recipes/images/kadala1.jpeg)
