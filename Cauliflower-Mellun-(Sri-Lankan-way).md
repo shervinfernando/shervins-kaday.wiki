@@ -27,3 +27,5 @@
 * Fry the chopped onions, black mustard seeds, cumin seeds, cinnamon stick, broken dried chilies and curry leaves.
 * When the onions are softened add the steamed cauliflower and the mellun paste to the pan and mix it together.
 * Add salt for taste and seasoning. Fry for a few more minutes and then your dish is done.
+
+![cauliflower](https://github.com/shervinfernando/shervins-kaday/blob/master/recipes/images/cauliflower.png)
