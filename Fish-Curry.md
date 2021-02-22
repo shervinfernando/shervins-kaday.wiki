@@ -5,7 +5,7 @@
 * 6 cloves of Garlic
 * 2 medium-sized green chilli whole
 * 2-3 inch pandan leaf
-* 5 large onion
+* 1 large onion
 * 1-inch cinnamon piece
 * 1 tsp each cumin seeds and ground coriander coarsely crushed
 * 1 tsp each fenugreek seeds and brown mustard seeds, coarsely crushed
@@ -22,6 +22,7 @@
 
 * In 1/4 cup of water soak the goraka pieces or 10 minutes. Or use tamarind.  Note: Do not throw the water when done.
 * Combine fish, half the turmeric and ½ tsp salt in a bowl, mix to coat well and set aside for 1 hour.
+* Diced the onions and garlic.
 * Heat oil in a large saucepan over medium-high heat, add whole spices and curry leaves and stir until spices pop (1 minute), then add onion, garlic and green chilli and stir occasionally until tender (4-5 minutes). 
 * Stir in ground spices, sauté until fragrant, then add tomato and cook until they begin to break down (2-3 minutes). 
 * Add Fish and let it slightly fry on both sides.
