@@ -24,6 +24,7 @@
 1.	Cut the pork and its fat into 1-inch chunks
 2.	Marinate for few hours or overnight by adding items listed under Marinate to diced pork.
 3.	Fry the marinated pork for 5 min using the ingredients listed under Frying.
-4.	Place ½ cup of water, goraka and Pork into a pressure cooker and cook it for 5 min under pressure.  (Note: 
+4.	Place ½ cup of water, goraka and Pork into a pressure cooker and cook it for 5 min under pressure.  
+(Note: if dont have a pressure cooker, skip this step and add another 40 min to the next step)
 5.	Place pork back into a heavy bottom sauce-pan and cook for another 20 min with heat down to a simmer.
 6.	Add lime – that’s it
